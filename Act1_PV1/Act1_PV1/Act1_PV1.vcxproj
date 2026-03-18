@@ -135,7 +135,7 @@
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Act1_PV1.cpp" />
+    <ClCompile Include="ACT1.cpp" />
     <ClCompile Include="PJ.cpp" />
   </ItemGroup>
   <ItemGroup>

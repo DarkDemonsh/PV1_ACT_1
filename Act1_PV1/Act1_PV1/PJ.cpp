@@ -74,7 +74,7 @@ void PJ::Mov() {
 	}
 
 		if (pos.x <= 0) {
-			pos.x = 800;
+			pos.x = 0;
 		}
 	}
 		if (IsKeyDown(KEY_D)) {
@@ -89,8 +89,8 @@ void PJ::Mov() {
 				cambio = frame ? walkder1 : walkder2;
 			}
 
-			if (pos.x >= 800) {
-				pos.x = 0;
+			if (pos.x >= xx-rec.x) {
+				pos.x = xx - rec.x;
 
 			}
 		}

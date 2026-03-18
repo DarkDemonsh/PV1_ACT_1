@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{851EFB9D-0CE5-4D1E-A526-AD839E67119F}|Act1_PV1\\Act1_PV1.vcxproj|E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\Act1_PV1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{851EFB9D-0CE5-4D1E-A526-AD839E67119F}|Act1_PV1\\Act1_PV1.vcxproj|solutionrelative:Act1_PV1\\Act1_PV1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{851EFB9D-0CE5-4D1E-A526-AD839E67119F}|Act1_PV1\\Act1_PV1.vcxproj|E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\ACT1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{851EFB9D-0CE5-4D1E-A526-AD839E67119F}|Act1_PV1\\Act1_PV1.vcxproj|solutionrelative:Act1_PV1\\ACT1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{851EFB9D-0CE5-4D1E-A526-AD839E67119F}|Act1_PV1\\Act1_PV1.vcxproj|E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\PJ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -34,7 +34,8 @@
               "RelativeToolTip": "Act1_PV1\\PJ.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-03-17T21:21:35.343Z"
+              "WhenOpened": "2026-03-17T21:21:35.343Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -44,7 +45,7 @@
               "RelativeDocumentMoniker": "Act1_PV1\\PJ.cpp",
               "ToolTip": "E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\PJ.cpp",
               "RelativeToolTip": "Act1_PV1\\PJ.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAFwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-03-17T21:21:25.533Z",
               "EditorCaption": ""
@@ -52,12 +53,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Act1_PV1.cpp",
-              "DocumentMoniker": "E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\Act1_PV1.cpp",
-              "RelativeDocumentMoniker": "Act1_PV1\\Act1_PV1.cpp",
-              "ToolTip": "E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\Act1_PV1.cpp",
-              "RelativeToolTip": "Act1_PV1\\Act1_PV1.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABDAAAAAAAAAA==",
+              "Title": "ACT1.cpp",
+              "DocumentMoniker": "E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\ACT1.cpp",
+              "RelativeDocumentMoniker": "Act1_PV1\\ACT1.cpp",
+              "ToolTip": "E:\\Facultad\\Tecnicatura en Dise\u00F1o y desarollo de Videojuegos\\Cursando\\Programacion de Videojuegos I\\Semana 1\\Act 1\\PV1_ACT_1\\Act1_PV1\\Act1_PV1\\ACT1.cpp",
+              "RelativeToolTip": "Act1_PV1\\ACT1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-03-17T21:20:57.164Z",
               "EditorCaption": ""
